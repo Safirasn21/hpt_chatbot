@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+anthropic
+python-dotenv
+PyPDF2
+pydantic
